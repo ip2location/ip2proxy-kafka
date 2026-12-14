@@ -36,13 +36,13 @@ import java.util.Map;
 import static org.junit.jupiter.api.Assertions.*;
 
 public class InsertIP2ProxyTest {
-    private static String binFile = "IP2PROXY-LITE-PX1.BIN";
+    private static String binFile = "ip2proxy-px1-sample.ipv6.bin";
     private static String binFilePath;
 
     private static String ip = "8.8.8.8";
     private static String inputField = "ip_address";
     private static String countryField = "ip2proxy_country_code";
-    private static String expectedCountry = "-"; // LITE PX BIN files only carry PUB proxies
+    private static String expectedCountry = "-";
 
     private InsertIP2Proxy<SourceRecord> xform;
 
